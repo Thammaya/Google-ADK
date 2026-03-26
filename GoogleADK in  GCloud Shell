@@ -1,0 +1,15 @@
+Update your PATH environment variable and install project requirements including a version of ADK compatible with Agent Engine by running the following commands in the Cloud Shell Terminal:
+
+export PATH=$PATH:"/home/${USER}/.local/bin"
+python3 -m pip install -r adk_to_ge/requirements.txt
+gcloud config set project qwiklabs-gcp-04-6879cc21a00b
+
+Write a .env file to provide authentication details for this agent directory by running the following in the Cloud Shell Terminal:
+
+cd ~/adk_to_ge
+cat << EOF > bigquery_agent/.env
+GOOGLE_GENAI_USE_VERTEXAI=TRUE
+GOOGLE_CLOUD_PROJECT=qwiklabs-gcp-04-6879cc21a00b
+GOOGLE_CLOUD_LOCATION=global
+MODEL=gemini-2.5-flash
+EOF
