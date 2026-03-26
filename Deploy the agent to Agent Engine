@@ -1,0 +1,4 @@
+adk deploy agent_engine bigquery_agent \
+--display_name "BigQuery Pool Data Agent" \
+--region us-central1 \
+--staging_bucket gs://qwiklabs-gcp-04-6879cc21a00b-bucket
